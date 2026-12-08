@@ -301,7 +301,6 @@
     initTabs();
     initGalleries();
     initLightbox();
-    initThemeToggle();
     initContactForm();
   });
 })();
