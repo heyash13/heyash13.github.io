@@ -230,7 +230,7 @@
       }
     }
 
-    applyTheme(savedTheme === "dark" ? "dark" : "light");
+    applyTheme(savedTheme === "light" ? "light" : "dark");
 
     if (toggleBtn) {
       toggleBtn.addEventListener("click", function () {
