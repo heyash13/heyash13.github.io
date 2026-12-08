@@ -23,8 +23,11 @@
   <meta property="og:title" content="Ashish Vishwakarma — Security Engineer &amp; Malware / AI Security Researcher" />
   <meta property="og:description" content="Security Engineer Specialist at Google Operations Center. Android malware reverse engineer, AI/ML security researcher, and NASA &amp; Harvard Hall of Fame researcher. Open to global security engineering roles." />
   <meta property="og:url" content="https://heyash13.github.io/" />
-  <meta property="og:image" content="https://heyash13.github.io/assets/profile-main.jpg" />
-  <meta property="og:image:alt" content="Ashish Vishwakarma, Security Engineer Specialist" />
+  <meta property="og:image" content="https://heyash13.github.io/assets/og-card.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="2400" />
+  <meta property="og:image:height" content="1260" />
+  <meta property="og:image:alt" content="Ashish Vishwakarma, Security Engineer Specialist at Google Operations Center" />
   <meta property="profile:first_name" content="Ashish" />
   <meta property="profile:last_name" content="Vishwakarma" />
 
@@ -32,7 +35,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Ashish Vishwakarma — Security Engineer &amp; Malware / AI Security Researcher" />
   <meta name="twitter:description" content="Security Engineer Specialist at Google Operations Center. Android malware reverse engineer, AI/ML security researcher, NASA &amp; Harvard Hall of Fame." />
-  <meta name="twitter:image" content="https://heyash13.github.io/assets/profile-main.jpg" />
+  <meta name="twitter:image" content="https://heyash13.github.io/assets/og-card.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -83,7 +86,7 @@
         <span>ASHISH VISHWAKARMA</span>
       </div>
       <div class="top-meta-right">
-        <span>ANDROID VRP · NASA &amp; HARVARD HOF · TRYHACKME TOP 1%</span>
+        <span>ANDROID VRP · NASA &amp; HARVARD HALL OF FAME · TRYHACKME TOP 1%</span>
         <span>ISBN 978-99993-1-396-4</span>
       </div>
     </div>
@@ -166,7 +169,7 @@
             <p class="hero-subrole-line">B.Tech Computer Engineering (Cybersecurity), Parul University · BSCP · AWS SCS-C02 · eMAPT · eWPT</p>
 
             <p class="hero-summary-text">
-              Security engineer with <strong>4+ years</strong> of hands-on experience across application &amp; product security, mobile and malware reverse engineering, and AI/ML security. Currently reverse engineering ML-clustered Android malware campaigns at ecosystem scale at <strong>Google Operations Center</strong>; previously led end-to-end web, API, and mobile VAPT plus GenAI/RAG red-teaming for Tier-1 banking and fintech clients at <strong>Appknox</strong>, architected cloud AD attack labs at <strong>EC-Council</strong>, and investigated threat-actor infrastructure at <strong>HackerHeal</strong>. Comfortable from Burp Suite and secure code review down to Smali/DEX bytecode and native ARM ELF (<code>.so</code>) binaries in IDA Pro, Ghidra, and radare2.
+              Security engineer with <strong>4+ years</strong> of hands-on experience across application &amp; product security, mobile and malware reverse engineering, and AI/ML security. Currently reverse engineering ML-clustered Android malware campaigns at ecosystem scale at <strong>Google Operations Center</strong>; previously led end-to-end web, API, and mobile Vulnerability Assessment and Penetration Testing (VAPT) plus GenAI/RAG red-teaming for Tier-1 banking and fintech clients at <strong>Appknox</strong>, architected cloud AD attack labs at <strong>EC-Council</strong>, and investigated threat-actor infrastructure at <strong>HackerHeal</strong>. Comfortable from Burp Suite and secure code review down to Smali/DEX bytecode and native ARM ELF (<code>.so</code>) binaries in IDA Pro, Ghidra, and radare2.
             </p>
 
             <div class="credential-ribbon">
@@ -209,7 +212,7 @@
         <div class="metric-cell">
           <div class="metric-label">Vulnerability Disclosure</div>
           <div class="metric-number">Google · NASA · Harvard</div>
-          <div class="metric-desc">Verified Conscrypt BoringSSL JNI race condition (Android VRP) &amp; Hall of Fame acknowledgments from NASA and Harvard University.</div>
+          <div class="metric-desc">Verified Conscrypt BoringSSL JNI race condition (Android Vulnerability Reward Program, VRP) &amp; Hall of Fame acknowledgments from NASA and Harvard University.</div>
         </div>
         <div class="metric-cell">
           <div class="metric-label">Offensive Ranking</div>
@@ -403,16 +406,16 @@
         <!-- Ongoing 1: REFLEX -->
         <article class="research-card">
           <div class="research-header">
-            <span class="research-type-badge">ONGOING RESEARCH · AI SAFETY &amp; CAPABILITY ELICITATION</span>
+            <span class="research-type-badge">ONGOING RESEARCH · AI SAFETY · REFUSAL &amp; CAPABILITY ELICITATION</span>
             <span class="project-date">2026 · WHITE-BOX MODEL INTERNALS · PUBLICATION IN PREPARATION</span>
           </div>
-          <h3 class="research-title">REFLEX: White-box Capability Elicitation and Sandbagging Detection</h3>
+          <h3 class="research-title">REFLEX: White-box Analysis of Refusal and Sandbagged Capabilities</h3>
           <p class="research-venue">Independent AI Safety Research · Methodology withheld</p>
           <p class="research-abstract">
-            REFLEX studies <strong>sandbagging</strong>, where a model hides a capability by deliberately underperforming instead of refusing. The tool works directly inside a model's internal activations to detect this behaviour and surface the withheld capability on open-ended generation tasks, without access to any secret unlock key or password.
+            REFLEX works directly inside a model's internal activations to study two ways a capability can stay hidden: <strong>refusal</strong>, where the model declines to answer, and <strong>sandbagging</strong>, where it answers but deliberately underperforms. For refusal, it profiles where in the network a model separates understanding a task from deciding to decline it, so that decision can be studied on its own rather than guessed from the final text, with a focus on over-refusal and the geometry of safety behaviour.
           </p>
           <p class="research-abstract">
-            On a controlled benchmark of deliberately hidden mathematical reasoning, REFLEX recovers a substantial share of the concealed performance across a large, difficulty-graded sample. Full methodology is kept private pending publication.
+            A core theme is fidelity: telling a genuine inability apart from a suppressed one, and separating "not a refusal" from an answer that is actually on-task and correct. On a controlled benchmark of deliberately hidden mathematical reasoning, REFLEX recovers a substantial share of the concealed performance across a large, difficulty-graded sample, without access to any secret unlock key or password. Full methodology is kept private pending publication.
           </p>
         </article>
 
@@ -480,6 +483,7 @@
                   alt="Android Security Team verification email for Conscrypt vulnerability"
                   data-lightbox="true"
                   data-lightbox-caption="Android Security Team official triage confirmation rating the Conscrypt BoringSSL JNI race condition as Moderate severity (Sept 22, 2026)"
+                  style="max-height: 150px; width: auto; margin: 0 auto; display: block; object-fit: contain;"
                 />
                 <p class="evidence-caption">
                   PLATE 3.1 // Official confirmation from the Google Android Security Team verifying the Conscrypt native pointer race condition as Moderate severity.
@@ -489,46 +493,78 @@
           </div>
         </article>
 
-        <!-- Research 2: Published Book — Hacker's Havoc -->
+        <!-- Recognition: NASA Hall of Fame -->
         <article class="research-card">
           <div class="research-header">
-            <span class="research-type-badge">PUBLISHED BOOK · ELIVA PRESS</span>
-            <span class="project-date">2024 · 74 PAGES · ISBN: 978-99993-1-396-4</span>
+            <span class="research-type-badge">SECURITY HALL OF FAME · NASA VDP</span>
+            <span class="project-date">NOV 15, 2024 · NASA VULNERABILITY DISCLOSURE POLICY</span>
           </div>
           <div class="research-body-grid">
             <div>
-              <h3 class="research-title">Hacker's Havoc: A Blueprint for Dominance — A Beginner's Guide to Cybersecurity Learning</h3>
-              <p class="research-venue">Eliva Press · International Academic Publishing House · ISBN 978-99993-1-396-4</p>
+              <h3 class="research-title">NASA Vulnerability Disclosure Hall of Fame</h3>
+              <p class="research-venue">National Aeronautics and Space Administration (NASA)</p>
               <p class="research-abstract">
-                Authored an internationally published cybersecurity book seamlessly blending technical intricacies with real-world threat analysis—guiding readers from foundational encryption, Linux systems internals, and networking to cutting-edge domains including Artificial Intelligence, blockchain, and quantum security.
-              </p>
-              <p class="research-abstract">
-                Examines structured adversary emulation, vulnerability research, ethical hacking considerations, and practical defensive strategies to navigate modern cyber threat landscapes.
+                Received an official Letter of Recognition from Mary W. Jackson NASA Headquarters, signed by <strong>Mike Witt</strong>, Senior Agency Information Security Officer (NASA OCIO), for responsibly identifying and reporting security vulnerabilities in NASA's public-facing infrastructure under the NASA Vulnerability Disclosure Policy (VDP).
               </p>
               <div class="project-links">
-                <a class="btn-editorial primary" href="https://www.elivapress.com/en/book/book-3073277770/" target="_blank" rel="noopener noreferrer">
-                  ↗ Official Eliva Press Book Page
-                </a>
-                <a class="btn-editorial" href="https://www.linkedin.com/posts/ashishvishwakarma13_picture-1-in-2020-i-installed-linux-for-activity-7197320261992341505-9YkZ" target="_blank" rel="noopener noreferrer">
-                  ↗ LinkedIn Author Post
+                <a class="btn-editorial" href="https://www.linkedin.com/posts/ashishvishwakarma13_aaj-panner-khaunga-thanks-nasa-national-activity-7264925582524653568-G6qS" target="_blank" rel="noopener noreferrer">
+                  ↗ View NASA Recognition Post
                 </a>
               </div>
             </div>
             <div>
               <div class="evidence-frame">
                 <img
-                  src="assets/book-cover-eliva.jpg"
-                  alt="Official Book Cover — Hacker's Havoc: A Blueprint for Dominance by Ashish Vishwakarma"
+                  src="assets/nasa-hall-of-fame.jpg"
+                  alt="NASA Vulnerability Disclosure Recognition Letter"
                   data-lightbox="true"
-                  data-lightbox-caption="Official Book Cover — Hacker's Havoc: A Blueprint for Dominance: A Beginner's Guide to Cybersecurity Learning (Eliva Press, ISBN 978-99993-1-396-4)"
-                  style="max-height: 360px; width: auto; margin: 0 auto; object-fit: contain;"
+                  data-lightbox-caption="NASA Vulnerability Disclosure Policy (VDP) Letter of Appreciation signed by Mike Witt, Senior Agency Information Security Officer (Nov 15, 2024)"
+                  style="max-height: 150px; width: auto; margin: 0 auto; display: block; object-fit: contain;"
                 />
-                <p class="evidence-caption">
-                  PLATE 3.2 // Official front cover of <em>Hacker's Havoc: A Blueprint for Dominance</em> published by Eliva Press (ISBN 978-99993-1-396-4).
-                </p>
               </div>
             </div>
           </div>
+        </article>
+
+        <!-- Recognition: Harvard University Hall of Fame -->
+        <article class="research-card">
+          <div class="research-header">
+            <span class="research-type-badge">SECURITY HALL OF FAME · HARVARD UNIVERSITY</span>
+            <span class="project-date">JAN 6, 2025 · AUTHENTICATION BYPASS</span>
+          </div>
+          <div class="research-body-grid">
+            <div>
+              <h3 class="research-title">Harvard University Security Hall of Fame (Authentication Bypass)</h3>
+              <p class="research-venue">Harvard University Information Technology</p>
+              <p class="research-abstract">
+                Received an official framed Letter of Appreciation signed by <strong>Christian Hamer</strong>, Chief Information Security Officer at <strong>Harvard University Information Technology</strong>, for responsibly reporting an authentication bypass vulnerability in January 2025, with reproduction steps that allowed the team to work with the impacted site administrators.
+              </p>
+            </div>
+            <div>
+              <div class="evidence-frame">
+                <img
+                  src="assets/harvard-hall-of-fame.jpg"
+                  alt="Harvard University Information Technology Letter of Appreciation"
+                  data-lightbox="true"
+                  data-lightbox-caption="Harvard University Information Technology Letter of Appreciation signed by Christian Hamer, Chief Information Security Officer (Jan 6, 2025)"
+                  style="max-height: 150px; width: auto; margin: 0 auto; display: block; object-fit: contain;"
+                />
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Research 2: Published Book — Hacker's Havoc -->
+        <article class="research-card">
+          <div class="research-header">
+            <span class="research-type-badge">PUBLISHED BOOK · ELIVA PRESS</span>
+            <span class="project-date">2024 · 74 PAGES · ISBN 978-99993-1-396-4</span>
+          </div>
+          <h3 class="research-title">Hacker's Havoc: A Blueprint for Dominance (A Beginner's Guide to Cybersecurity Learning)</h3>
+          <p class="research-venue">Eliva Press · International Academic Publishing House</p>
+          <p class="research-abstract">
+            An internationally published beginner's guide to cybersecurity, covering foundational encryption, Linux internals, and networking through to AI, blockchain, and quantum security, with practical notes on ethical hacking and defensive strategy.
+          </p>
         </article>
 
         <!-- Research 3: Multimodal Indirect Prompt Injection on DeepSeek & Medium Blog -->
@@ -967,85 +1003,13 @@
     <section id="panel-achievements" class="tab-panel" role="tabpanel">
       <div class="section-masthead">
         <div>
-          <span class="section-kicker">Section 05 // Hall of Fame, Honors, Olympiad &amp; Certifications</span>
+          <span class="section-kicker">Section 05 // Honors, Olympiad &amp; Certifications</span>
           <h2 class="section-title">Achievements &amp; Recognition</h2>
         </div>
-        <p class="section-subtitle">Official vulnerability disclosure acknowledgments, industry excellence awards, national olympiad rankings, and accredited certifications.</p>
+        <p class="section-subtitle">Industry excellence awards, national olympiad rankings, and accredited certifications. Vulnerability disclosure recognitions are listed under Research, Publications &amp; Advisories.</p>
       </div>
 
       <div class="achievements-grid">
-
-        <!-- Achievement 1: NASA Hall of Fame -->
-        <article class="ach-card">
-          <div class="ach-media">
-            <span class="ach-rank-stamp pine">HALL OF FAME · NASA VDP</span>
-            <img
-              src="assets/nasa-hall-of-fame.jpg"
-              alt="Framed NASA Vulnerability Disclosure Recognition Letter"
-              data-lightbox="true"
-              data-lightbox-caption="NASA Vulnerability Disclosure Policy (VDP) Letter of Appreciation signed by Mike Witt, Senior Agency Information Security Officer (Nov 15, 2024)"
-            />
-          </div>
-          <div class="ach-content">
-            <div>
-              <div class="ach-issuer">National Aeronautics and Space Administration (NASA) · Nov 15, 2024</div>
-              <h3 class="ach-title">NASA Vulnerability Disclosure Hall of Fame</h3>
-              <p class="ach-desc">
-                Awarded an official Letter of Recognition from Mary W. Jackson NASA Headquarters (signed by <strong>Mike Witt</strong>, Senior Agency Information Security Officer, NASA OCIO) for responsibly identifying and reporting security vulnerabilities in NASA's public-facing infrastructure under the NASA Vulnerability Disclosure Policy (VDP).
-              </p>
-            </div>
-            <a class="btn-editorial" href="https://www.linkedin.com/posts/ashishvishwakarma13_aaj-panner-khaunga-thanks-nasa-national-activity-7264925582524653568-G6qS" target="_blank" rel="noopener noreferrer">
-              ↗ View NASA Recognition Post
-            </a>
-          </div>
-        </article>
-
-        <!-- Achievement 2: Harvard University Hall of Fame -->
-        <article class="ach-card">
-          <div class="ach-media">
-            <span class="ach-rank-stamp pine">HALL OF FAME · HARVARD UNIVERSITY</span>
-            <img
-              src="assets/harvard-hall-of-fame.jpg"
-              alt="Framed Harvard University Information Technology Letter of Appreciation"
-              data-lightbox="true"
-              data-lightbox-caption="Harvard University Information Technology Letter of Appreciation signed by Christian Hamer, Chief Information Security Officer (Jan 6, 2025)"
-            />
-          </div>
-          <div class="ach-content">
-            <div>
-              <div class="ach-issuer">Harvard University Information Technology · Jan 6, 2025</div>
-              <h3 class="ach-title">Harvard University Security Hall of Fame (Authentication Bypass)</h3>
-              <p class="ach-desc">
-                Awarded an official framed Letter of Appreciation signed by <strong>Christian Hamer</strong>, Chief Information Security Officer at <strong>Harvard University Information Technology</strong>: <em>"Harvard Information Security would like to thank Ashish Vishwakarma for responsibly reporting an authentication bypass vulnerability in January, 2025 along with instructions for reproducing the problem and allowing us to work with the impacted site administrators."</em>
-              </p>
-            </div>
-          </div>
-        </article>
-
-        <!-- Achievement 2: Google Android VRP -->
-        <article class="ach-card">
-          <div class="ach-media">
-            <span class="ach-rank-stamp">MODERATE SEVERITY · ANDROID VRP</span>
-            <img
-              src="assets/google-vrp-conscrypt.jpg"
-              alt="Google Android VRP Verification"
-              data-lightbox="true"
-              data-lightbox-caption="Google Android Vulnerability Reward Program — Moderate severity verification for Conscrypt BoringSSL JNI race condition"
-            />
-          </div>
-          <div class="ach-content">
-            <div>
-              <div class="ach-issuer">Google Android Security Team · Sept 2026</div>
-              <h3 class="ach-title">Google Android VRP — Verified Vulnerability Finder</h3>
-              <p class="ach-desc">
-                Reported a native concurrency race condition in Android's <strong>Conscrypt</strong> BoringSSL JNI wrapper (<code>exportKeyingMaterial()</code> dereferencing native <code>ssl</code> pointer without a read lock, causing a native <code>SIGSEGV</code> when <code>close()</code> runs concurrently). Verified and rated <strong>Moderate severity</strong> by the Android Security Team.
-              </p>
-            </div>
-            <a class="btn-editorial" href="https://www.linkedin.com/posts/ashishvishwakarma13_google-activity-7507914552135540736-b-PC" target="_blank" rel="noopener noreferrer">
-              ↗ View Android VRP Post
-            </a>
-          </div>
-        </article>
 
         <!-- Achievement 3: SOF National Cyber Olympiad Topper -->
         <article class="ach-card">
