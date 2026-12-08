@@ -3,11 +3,11 @@
 
   var VALID_TABS = [
     "home",
-    "projects",
     "research",
     "experience",
     "volunteering",
     "achievements",
+    "projects",
     "contact"
   ];
 
