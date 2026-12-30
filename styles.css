@@ -992,17 +992,6 @@ img {
   margin-bottom: 1.35rem;
 }
 
-.research-type-badge {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  padding: 0.25rem 0.65rem;
-  border: 1px solid var(--border-strong);
-  background-color: var(--bg-paper);
-}
-
 .research-body-grid {
   display: grid;
   grid-template-columns: 1.3fr 1fr;
