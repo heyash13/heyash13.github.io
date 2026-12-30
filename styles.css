@@ -1702,3 +1702,45 @@ img {
     border-bottom: 1px solid var(--border-hairline);
   }
 }
+
+/* Open source contributions list */
+.contrib-list {
+  list-style: none;
+  margin: 1.1rem 0 0;
+  padding: 0;
+}
+
+.contrib-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+  gap: 0.25rem 1.5rem;
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.contrib-list a,
+.text-link {
+  color: var(--text-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--accent-vermilion);
+  text-underline-offset: 0.25em;
+}
+
+.contrib-list a {
+  font-weight: 600;
+}
+
+.contrib-list a:hover,
+.text-link:hover {
+  color: var(--accent-vermilion);
+}
+
+.contrib-list span {
+  color: var(--text-body);
+}
+
+@media (max-width: 720px) {
+  .contrib-list li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
